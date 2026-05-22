@@ -1,0 +1,63 @@
+.root {
+  padding: 24px;
+  background: #1a1825;
+  min-height: 100vh;
+  color: #e8e6f0;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.loading { color: #9994b0; padding: 24px; }
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #a78bfa;
+}
+
+.section {
+  margin-bottom: 28px;
+}
+
+.section h2 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9994b0;
+  margin-bottom: 12px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #e8e6f0;
+  margin-bottom: 12px;
+}
+
+.input, .textarea {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #e8e6f0;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.input:focus, .textarea:focus { border-color: rgba(167, 139, 250, 0.4); }
+.textarea { resize: vertical; }
+
+.saveBtn {
+  background: linear-gradient(135deg, #7c5cbf, #a78bfa);
+  color: white;
+  padding: 10px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.15s, transform 0.15s;
+}
+.saveBtn:hover { opacity: 0.9; transform: translateY(-1px); }
